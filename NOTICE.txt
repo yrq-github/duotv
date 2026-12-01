@@ -1,0 +1,21 @@
+双屏TV V1.00 — 安卓双屏掌机适配
+
+界面与频道逻辑基于本项目“极简TV-iux”0.3.0（yooboxy1 版本）。
+第三方来源署名：aiyakuaile/easy_tv_live
+https://github.com/aiyakuaile/easy_tv_live
+原项目许可证：CC BY-NC-SA 4.0；见 LICENSE。
+本衍生应用的界面、订阅解析与改动亦按 CC BY-NC-SA 4.0 提供。
+双屏TV作者B站：真系有料。
+https://space.bilibili.com/3461572838034339
+
+改动：Android 原生播放 + 下屏 WebView 控制界面；双屏分工与页面交换；
+将 IUX 配色、圆角列表、分组、收藏、订阅与主题迁移到 Android；
+新“双屏TV”名称与双屏图形标识；系统输入法和手柄接入。
+不使用原“极简TV”品牌图标。来源署名保留。
+
+AndroidX Media3 / ExoPlayer 1.5.1：Apache License 2.0。
+https://github.com/androidx/media
+构建所用 AndroidX 等依赖保留各自许可证；APK 的 META-INF 保留依赖声明。
+内置 default.m3u 是 upstream temp 的备用副本；在线内容与可用性由源提供方决定。
+
+点播支持：JSON/XML 采集及 HTTP 直连节点，复用 AndroidX Media3 播放器。
