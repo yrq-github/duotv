@@ -58,4 +58,4 @@
 
 Bug反馈、掌机交流企鹅群：970709221
 
-本项目发布 APK、使用说明与截图，不提供源码下载。许可与第三方署名见 [LICENSE](LICENSE) 和 [NOTICE.txt](NOTICE.txt)。
+许可与第三方署名见 [LICENSE](LICENSE) 和 [NOTICE.txt](NOTICE.txt)。
