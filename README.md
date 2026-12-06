@@ -1,4 +1,4 @@
-# 双屏TV duoTV V1.10
+# 双屏TV duoTV V1.11
 
 双屏TV是一款为安卓双屏掌机设计的直播与影视点播应用。一屏播放，一屏浏览频道、搜索和选集，也可以一键交换两屏。**永久免费。**
 
@@ -6,11 +6,11 @@
 
 ## 下载
 
-[下载 V1.10 APK](https://github.com/yrq-github/duotv/releases/download/v1.10/duoTV-V1.10.apk) · [V1.10 更新记录](https://github.com/yrq-github/duotv/releases/tag/v1.10) · [历史版本](https://github.com/yrq-github/duotv/releases)
+[下载 V1.11 APK](https://github.com/yrq-github/duotv/releases/download/v1.11/duoTV-V1.11.apk) · [V1.11 更新记录](https://github.com/yrq-github/duotv/releases/tag/v1.11) · [历史版本](https://github.com/yrq-github/duotv/releases)
 
-V1.10 可覆盖升级，保留订阅、收藏等数据。
+V1.11 可覆盖升级，保留订阅、收藏等数据。
 
-## V1.10 更新
+## V1.11 更新
 
 相较 V1.00 实验版：
 
