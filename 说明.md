@@ -1,4 +1,4 @@
-# 双屏TV duoTV V1.21
+# 双屏TV duoTV V1.22
 
 双屏TV是一款为安卓双屏掌机设计的直播与影视点播应用。一屏播放，一屏浏览频道、搜索和选集，也可以一键交换两屏。**永久免费。**
 
@@ -6,14 +6,15 @@
 
 ## 下载
 
-[下载 V1.21 APK](https://github.com/yrq-github/duotv/releases/download/v1.21/duoTV-V1.21.apk) · [V1.21 更新记录](https://github.com/yrq-github/duotv/releases/tag/v1.21) · [历史版本](https://github.com/yrq-github/duotv/releases)
+[下载 V1.22 APK](https://github.com/yrq-github/duotv/releases/download/v1.22/duoTV-V1.22.apk) · [V1.22 更新记录](https://github.com/yrq-github/duotv/releases/tag/v1.22) · [历史版本](https://github.com/yrq-github/duotv/releases)
 
-V1.21 可覆盖升级，保留订阅、收藏等数据。
+V1.22 可覆盖升级，保留订阅、收藏等数据。
 
-## V1.21 更新
+## V1.22 更新
 
 相较 V1.00 实验版：
 
+- **闪退修复**：修复下屏点击影视节点下拉框闪退，节点及筛选下拉框统一支持触屏和手柄操作，并修正相关弹窗的窗口类型冲突。
 - **输入法修复**：修复下屏输入法无法调起的问题；键盘弹出时保持正常字号和按钮大小，输入框自动避让；退出输入框、点击空白处或按 B 时自动收起键盘，切换输入框时保持打开。
 - **第三方桌面兼容**：优化游典、DDScitra 等第三方桌面下的双屏显示，修复息屏亮屏后页面被桌面覆盖、恢复播放只有声音没有画面等问题。
 - **播放历史**：按源记录，支持清空历史和收藏。
