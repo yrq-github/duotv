@@ -1,4 +1,4 @@
-# 双屏TV duoTV V1.22
+# 双屏TV duoTV V1.3
 
 双屏TV是一款为安卓双屏掌机设计的直播与影视点播应用。一屏播放，一屏浏览频道、搜索和选集，也可以一键交换两屏。**永久免费。**
 
@@ -6,9 +6,16 @@
 
 ## 下载
 
-[下载 V1.22 APK](https://github.com/yrq-github/duotv/releases/download/v1.22/duoTV-V1.22.apk) · [V1.22 更新记录](https://github.com/yrq-github/duotv/releases/tag/v1.22) · [历史版本](https://github.com/yrq-github/duotv/releases)
+[下载 V1.3 APK](https://github.com/yrq-github/duotv/releases/download/v1.3/duoTV-V1.3.apk) · [V1.3 更新记录](https://github.com/yrq-github/duotv/releases/tag/v1.3) · [历史版本](https://github.com/yrq-github/duotv/releases)
 
-V1.22 可覆盖升级，保留订阅、收藏等数据。
+V1.3 可覆盖升级，保留订阅、收藏等数据。
+
+## V1.3 更新
+
+- **远程添加订阅**。在「设置 → 订阅管理 → 远程添加」开启接收，用同一网络内的手机或电脑打开掌机显示的地址，输入配对码后提交订阅链接，或粘贴 M3U、TXT、JSON 内容。
+- **直播源兼容**。支持 M3U／M3U8 频道列表、带 `#genre#` 分组的 TXT 列表，以及 TVBox 单仓配置中可直连的直播列表。
+- **点播源兼容**。支持 CMS 采集站的 JSON／XML 接口和直连 HTTP 点播接口。TVBox 单仓保留兼容的直连节点，多仓支持 `urls` 和 `storeHouse` 目录并可逐级打开。依赖 Spider、JAR、JS 或 Python 爬虫的节点会自动过滤。
+- **订阅迁移**。首次安装的订阅列表为空，覆盖旧版会保留订阅和收藏。旧版默认直播源以「TV直播源」显示，可修改或删除。
 
 ## V1.22 更新
 
@@ -49,15 +56,19 @@ V1.22 可覆盖升级，保留订阅、收藏等数据。
 
 ## 内容源
 
-安装包仅内置默认直播源；其余为可选订阅，在设置中自行添加。
+订阅地址可在「设置 → 订阅管理」手动添加，也可通过「远程添加」提交。首次安装的订阅列表为空。
 
 | 源名称 | 内容 | 订阅地址 | 是否内置 |
 | --- | --- | --- | --- |
-| 默认直播源（easy_tv_live） | 直播频道 | https://raw.githubusercontent.com/aiyakuaile/easy_tv_live/main/temp | 是 |
+| 旧版 TV直播源（easy_tv_live） | 直播频道 | https://raw.githubusercontent.com/aiyakuaile/easy_tv_live/main/temp | 否 |
 | 非凡影视 | 影视、动漫与短剧点播 | https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/ | 否 |
 | IPTV-org 中国频道 | 直播 | https://iptv-org.github.io/iptv/countries/cn.m3u | 否 |
 | IPTV-org 中文频道 | 直播 | https://iptv-org.github.io/iptv/languages/zho.m3u | 否 |
 | IPTV-org 电影频道 | 电影直播，以海外频道为主 | https://iptv-org.github.io/iptv/categories/movies.m3u | 否 |
+| 牛虎单仓（点播） | TVBox 单仓，可直连点播节点及直播列表 | https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json | 否 |
+| 牛虎精选多仓 | TVBox 多仓，`storeHouse` | https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/tv8.json | 否 |
+| 牛虎自用仓库 | TVBox 多仓，`urls`（TXT 文件） | https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/%E8%87%AA%E7%94%A8%E4%BB%93%E5%BA%93.txt | 否 |
+| 牛虎独立直播 | TXT 分组直播列表 | https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/live.txt | 否 |
 
 内容和可用性以各源为准，其他影视、动漫、短剧源可自行添加。
 
