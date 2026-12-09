@@ -65,12 +65,8 @@ V1.3 可覆盖升级，保留订阅、收藏等数据。
 | IPTV-org 中国频道 | 直播 | https://iptv-org.github.io/iptv/countries/cn.m3u | 否 |
 | IPTV-org 中文频道 | 直播 | https://iptv-org.github.io/iptv/languages/zho.m3u | 否 |
 | IPTV-org 电影频道 | 电影直播，以海外频道为主 | https://iptv-org.github.io/iptv/categories/movies.m3u | 否 |
-| 牛虎单仓（点播） | TVBox 单仓，可直连点播节点及直播列表 | https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json | 否 |
-| 牛虎精选多仓 | TVBox 多仓，`storeHouse` | https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/tv8.json | 否 |
-| 牛虎自用仓库 | TVBox 多仓，`urls`（TXT 文件） | https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/%E8%87%AA%E7%94%A8%E4%BB%93%E5%BA%93.txt | 否 |
-| 牛虎独立直播 | TXT 分组直播列表 | https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/live.txt | 否 |
 
-内容和可用性以各源为准，其他影视、动漫、短剧源可自行添加。
+更多源可访问 [niubihu1/tvbox](https://github.com/niubihu1/tvbox) 查看。 内容和可用性以各源为准。
 
 ## 作者与反馈
 
