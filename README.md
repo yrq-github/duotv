@@ -1,4 +1,4 @@
-# 双屏TV duoTV V1.3
+# 双屏TV duoTV V1.3.2
 
 双屏TV是一款为安卓双屏掌机设计的直播与影视点播应用。一屏播放，一屏浏览频道、搜索和选集，也可以一键交换两屏。**永久免费。**
 
@@ -6,11 +6,11 @@
 
 ## 下载
 
-[下载 V1.3 APK](https://github.com/yrq-github/duotv/releases/download/v1.3/duoTV-V1.3.apk) · [V1.3 更新记录](https://github.com/yrq-github/duotv/releases/tag/v1.3) · [历史版本](https://github.com/yrq-github/duotv/releases)
+[下载 V1.3.2 APK](https://github.com/yrq-github/duotv/releases/download/v1.3.2/duoTV-V1.3.2.apk) · [V1.3.2 更新记录](https://github.com/yrq-github/duotv/releases/tag/v1.3.2) · [历史版本](https://github.com/yrq-github/duotv/releases)
 
-V1.3 可覆盖升级，保留订阅、收藏等数据。
+V1.3.2 可覆盖升级，保留订阅、收藏等数据。
 
-## V1.3 更新
+## V1.3.2 更新
 
 - **远程添加订阅**。在「设置 → 订阅管理 → 远程添加」开启接收，用同一网络内的手机或电脑打开掌机显示的地址，输入配对码后提交订阅链接，或粘贴 M3U、TXT、JSON 内容。
 - **直播源兼容**。支持 M3U／M3U8 频道列表、带 `#genre#` 分组的 TXT 列表，以及 TVBox 单仓配置中可直连的直播列表。
