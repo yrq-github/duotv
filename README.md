@@ -1,4 +1,4 @@
-# 双屏TV duoTV V1.3.6
+# 双屏TV duoTV V1.4
 
 双屏TV是一款为安卓双屏掌机设计的直播与影视点播应用。一屏播放，一屏浏览频道、搜索和选集，也可以一键交换两屏。**永久免费。**
 
@@ -6,9 +6,15 @@
 
 ## 下载
 
-[下载 V1.3.6 APK](https://github.com/yrq-github/duotv/releases/download/v1.3.6/duoTV-V1.3.6.apk) · [V1.3.6 更新记录](https://github.com/yrq-github/duotv/releases/tag/v1.3.6) · [历史版本](https://github.com/yrq-github/duotv/releases)
+[下载 V1.4 APK](https://github.com/yrq-github/duotv/releases/download/v1.4/duoTV-V1.4.apk) · [V1.4 更新记录](https://github.com/yrq-github/duotv/releases/tag/v1.4) · [历史版本](https://github.com/yrq-github/duotv/releases)
 
-V1.3.6 可覆盖升级，保留订阅、收藏等数据。
+V1.4 可覆盖升级，保留订阅、收藏等数据。
+
+## V1.4 更新
+
+- **影视倍速播放**。点播时可在播放屏的比例按钮旁选择 0.5×、0.8×、1×、1.2×、1.5×、2×、3× 或 4×。
+- **单击切换清屏**。轻点播放画面显示进度条及按钮，再点一下隐藏。
+- **修复远程添加订阅**。解决部分浏览器提交时弹出「请从掌机显示的地址打开表单」的问题，订阅链接和粘贴内容均可正常提交。
 
 ## V1.3.6 更新
 
@@ -63,7 +69,7 @@ V1.3.6 可覆盖升级，保留订阅、收藏等数据。
 ## 简单操作
 
 - 触屏或方向键选择内容，A 播放，B 返回；L1/R1 翻页，L2/R2 切换线路。
-- 双击播放画面暂停或继续；单击显示换屏按钮，影视左右滑动快退、快进。
+- 双击播放画面暂停或继续；单击显示或隐藏播放控件，影视左右滑动快退、快进。
 - 操作屏按 Home 可回桌面，播放继续；播放屏按 Home，两屏回桌面并暂停。
 - 列表优先读取缓存，需要更新时点击“刷新源”。
 
